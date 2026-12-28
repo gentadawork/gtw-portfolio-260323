@@ -84,3 +84,13 @@
 - `npm run typecheck` 成功。
 - `npm run build` は通常権限では Vite の `realpath` 解決で `EPERM`。昇格実行では成功し、3つの HTML エントリを生成。
 - `git diff --check` 成功。旧日付 `2026-08-06` は対象ソースに残っていない。
+
+# Issue #48: GitHub Actions 依存を actions.lock で固定
+
+- [x] Actions workflow と現行の uses 指定を確認する
+- [x] workflow に `permissions: contents: read` を追加する
+- [x] 認証後に `gh actions-lock` を実行し、入れ子 Action の有無と lock 内容を確認する
+- [ ] 差分を検証してコミットし、master 向け PR を作成して GitHub Copilot にレビュー依頼
+
+## レビュー
+- `gh-actions-lock` で lockfile を生成し、オンライン検証とオフライン coverage 検証が成功。両 Action 定義にネストした `uses` はない。
