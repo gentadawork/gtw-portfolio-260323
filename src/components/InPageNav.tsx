@@ -8,7 +8,7 @@ type Props = {
 // ページ内ナビゲーションのスタイルを適用する
 export function InPageNav({ hiddenIds = [] }: Props) {
   return (
-    <nav className="in-pgage">
+    <nav className="in-page">
       <div className="inner">
         <ul>
           {navItems
