@@ -86,7 +86,7 @@
 - `git diff --check` 成功。旧日付 `2026-08-06` は対象ソースに残っていない。
 
 
-# Issue #35: in-page のタイポ修正
+# Issue #35: in-pgage のタイポ修正
 
 - [x] CSS、React コンポーネント、デザインテンプレートの誤記を洗い出す
 - [x] `in-page` を `in-page` に統一する
