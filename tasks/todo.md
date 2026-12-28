@@ -84,3 +84,15 @@
 - `npm run typecheck` 成功。
 - `npm run build` は通常権限では Vite の `realpath` 解決で `EPERM`。昇格実行では成功し、3つの HTML エントリを生成。
 - `git diff --check` 成功。旧日付 `2026-08-06` は対象ソースに残っていない。
+
+
+# Issue #35: in-pgage のタイポ修正
+
+- [x] CSS と React コンポーネントで使われている誤記を洗い出す
+- [x] `in-pgage` を `in-page` に統一する
+- [x] 型チェック・ビルド・差分を確認する
+- [x] コミットして master 向け PR を作成し、GitHub Copilot にレビュー依頼
+
+## レビュー
+- 既存のスタイル名とコンポーネントの className をまとめて修正。
+- `npm run build` 成功（型チェックと Vite 本番ビルド）。`git diff --check` 成功し、誤記の残存なし。
