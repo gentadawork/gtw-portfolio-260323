@@ -59,14 +59,14 @@
   }
 }
 
-#TOP001 nav.in-pgage {
+#TOP001 nav.in-page {
   margin-block-start: 0;
   @supports (animation-timeline: --root-scroll-timeline) {
     margin-block-start: calc(var(--space-xlarge) * 2 + var(--space-medium) + var(--font-size-xxxlarge) * 4);
   }
 }
 @media screen and (768px <= width) {
-  #TOP001 nav.in-pgage {
+  #TOP001 nav.in-page {
     margin-block-start: 0;
     @supports (animation-timeline: --root-scroll-timeline) {
       margin-block-start: calc(var(--space-xlarge) * 2 + var(--space-medium) + var(--line-height-xxxlarge) * 2);

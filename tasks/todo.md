@@ -84,14 +84,29 @@
 - `npm run typecheck` 成功。
 - `npm run build` は通常権限では Vite の `realpath` 解決で `EPERM`。昇格実行では成功し、3つの HTML エントリを生成。
 - `git diff --check` 成功。旧日付 `2026-08-06` は対象ソースに残っていない。
-# Issue対応計画（2026-12-28）
 
-- [x] Issue #35: `in-pgage` を `in-page` に統一し、検証・Copilot レビュー後に PR #49 を master にマージ
-- [x] Issue #48: actions.lock と最小 permissions を検証し、Copilot レビュー後に PR #50 を master にマージ
-- [x] Issue #11: 実装不要の判断を受け、not_planned で close
+# Issue #48: GitHub Actions 依存を actions.lock で固定
+
+- [x] Actions workflow と現行の uses 指定を確認する
+- [x] workflow に `permissions: contents: read` を追加する
+- [x] 認証後に `gh actions-lock` を実行し、入れ子 Action の有無と lock 内容を確認する
+- [x] 差分を検証してコミットし、master 向け PR を作成して GitHub Copilot にレビュー依頼
 
 ## レビュー
-- 現在のユーザー変更 6 ファイルは `stash@{0}`（`wip: user changes before issue work`）に保存済み。
-- #11 はユーザー判断により not_planned で close。#35 と #48 は master へのマージまで完了。
-- #35: PR #49 は競合解消後に master へマージ。Copilot の指摘はすべて解消済み。
 - #48: PR #50 は master へマージ。lockfile のオンライン/オフライン検証成功、Copilot は問題なしとレビュー。
+
+# Issue #35: in-pgage のタイポ修正
+
+- [x] CSS、React コンポーネント、デザインテンプレートの誤記を洗い出す
+- [x] `in-pgage` を `in-page` に統一する（デザインテンプレートを含む）
+- [x] 型チェック・ビルド・差分を確認する
+- [x] コミットして master 向け PR を作成し、GitHub Copilot にレビュー依頼
+
+## レビュー
+- CSS セレクター、React の className、デザインテンプレートの class を修正。
+- `npm run build` 成功（型チェックと Vite 本番ビルド）。`git diff --check` 成功し、誤記の残存なし（デザインテンプレートも確認）。
+- [x] PR #49 を最新 master に追従し、#48 の記録と統合する
+- #48: PR #50 は master へマージ。lockfile のオンライン/オフライン検証成功、Copilot は問題なしとレビュー。
+
+## 競合解消レビュー
+- `tasks/todo.md` の #48 と #35 の記録を両方保持し、master の変更を PR ブランチに取り込んだ。
