@@ -84,3 +84,14 @@
 - `npm run typecheck` 成功。
 - `npm run build` は通常権限では Vite の `realpath` 解決で `EPERM`。昇格実行では成功し、3つの HTML エントリを生成。
 - `git diff --check` 成功。旧日付 `2026-08-06` は対象ソースに残っていない。
+# Issue対応計画（2026-12-28）
+
+- [x] Issue #35: `in-pgage` を `in-page` に統一し、検証・Copilot レビュー後に PR #49 を master にマージ
+- [x] Issue #48: actions.lock と最小 permissions を検証し、Copilot レビュー後に PR #50 を master にマージ
+- [x] Issue #11: 実装不要の判断を受け、not_planned で close
+
+## レビュー
+- 現在のユーザー変更 6 ファイルは `stash@{0}`（`wip: user changes before issue work`）に保存済み。
+- #11 はユーザー判断により not_planned で close。#35 と #48 は master へのマージまで完了。
+- #35: PR #49 は競合解消後に master へマージ。Copilot の指摘はすべて解消済み。
+- #48: PR #50 は master へマージ。lockfile のオンライン/オフライン検証成功、Copilot は問題なしとレビュー。
