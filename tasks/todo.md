@@ -89,7 +89,7 @@
 # Issue #35: in-pgage のタイポ修正
 
 - [x] CSS、React コンポーネント、デザインテンプレートの誤記を洗い出す
-- [x] `in-page` を `in-page` に統一する
+- [x] `in-pgage` を `in-page` に統一する（デザインテンプレートを含む）
 - [x] 型チェック・ビルド・差分を確認する
 - [x] コミットして master 向け PR を作成し、GitHub Copilot にレビュー依頼
 
