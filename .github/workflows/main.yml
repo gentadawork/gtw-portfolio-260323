@@ -16,6 +16,9 @@ on:
         default: true
 
 # デプロイが同時に走ってサーバー上で競合しないようにする
+permissions:
+  contents: read
+
 concurrency:
   group: deploy-onamaecom
   cancel-in-progress: false
@@ -29,10 +32,10 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
           cache: npm
