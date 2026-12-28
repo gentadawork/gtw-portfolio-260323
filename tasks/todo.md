@@ -94,3 +94,18 @@
 
 ## レビュー
 - `gh-actions-lock` で lockfile を生成し、オンライン検証とオフライン coverage 検証が成功。両 Action 定義にネストした `uses` はない。
+
+# Issue #35: in-pgage のタイポ修正
+
+- [x] CSS、React コンポーネント、デザインテンプレートの誤記を洗い出す
+- [x] `in-pgage` を `in-page` に統一する（デザインテンプレートを含む）
+- [x] 型チェック・ビルド・差分を確認する
+- [x] コミットして master 向け PR を作成し、GitHub Copilot にレビュー依頼
+
+## レビュー
+- CSS セレクター、React の className、デザインテンプレートの class を修正。
+- `npm run build` 成功（型チェックと Vite 本番ビルド）。`git diff --check` 成功し、誤記の残存なし（デザインテンプレートも確認）。
+- [x] PR #49 を最新 master に追従し、#48 の記録と統合する
+
+## 競合解消レビュー
+- `tasks/todo.md` の #48 と #35 の記録を両方保持し、master の変更を PR ブランチに取り込んだ。

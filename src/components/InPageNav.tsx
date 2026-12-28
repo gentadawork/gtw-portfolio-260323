@@ -5,10 +5,10 @@ type Props = {
   hiddenIds?: readonly string[];
 };
 
-// クラス名の "in-pgage" は base.css 側の綴りに合わせている（既存の誤記）
+// ページ内ナビゲーションのスタイルを適用する
 export function InPageNav({ hiddenIds = [] }: Props) {
   return (
-    <nav className="in-pgage">
+    <nav className="in-page">
       <div className="inner">
         <ul>
           {navItems
